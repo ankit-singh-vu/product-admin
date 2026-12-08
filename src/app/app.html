@@ -9,15 +9,22 @@
     </div>
 
     <nav>
-      <a class="nav-item active">
+      <a class="nav-item"
+         routerLink="/dashboard"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }">
         Dashboard
       </a>
 
-      <a class="nav-item">
+      <a class="nav-item"
+         routerLink="/users"
+         routerLinkActive="active">
         Users
       </a>
 
-      <a class="nav-item">
+      <a class="nav-item"
+         routerLink="/products"
+         routerLinkActive="active">
         Products
       </a>
     </nav>
@@ -28,32 +35,14 @@
   <main class="main-content">
 
     <header class="header">
-      <h2>Dashboard</h2>
+      <h2>Product Admin</h2>
       <span>Welcome, Admin</span>
     </header>
 
     <section class="content">
-
-      <h1>Dashboard Overview</h1>
-      <p>Welcome to your product management system.</p>
-
-      <div class="stats">
-
-        <div class="card">
-          <h3>Total Users</h3>
-          <h2>{{ totalUsers() }}</h2>
-        </div>
-
-        <div class="card">
-          <h3>Total Products</h3>
-          <h2>{{ totalProducts() }}</h2>
-        </div>
-
-      </div>
-
+      <router-outlet></router-outlet>
     </section>
 
   </main>
 
 </div>
-
