@@ -8,5 +8,11 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('product-admin');
+
+  protected readonly title = signal('Product Admin');
+
+  protected readonly totalUsers = signal(120);
+
+  protected readonly totalProducts = signal(45);
+
 }
